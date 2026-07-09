@@ -1,0 +1,6 @@
+@TransactionHistoryService_HostAddress = http://localhost:5126
+
+GET {{TransactionHistoryService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
